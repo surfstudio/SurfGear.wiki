@@ -5,7 +5,7 @@ All migrated packages will match the Dart SDK lower constraint is >= 2.12.0-0.
 
 | Package name          | Is null safety supported (dev) |
 |-----------------------|--------------------------------|
-| surf_lint_rules.      | yes                            |
+| surf_lint_rules       | yes                            |
 | mwwm                  | no                             |
 | surf_injector         | no                             |
 | relation              | no                             |
